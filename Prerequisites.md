@@ -1,0 +1,1 @@
+> This page will contain the prerequisite skills and packages needed before installing ROS2.
